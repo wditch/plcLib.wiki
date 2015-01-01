@@ -2,6 +2,10 @@ Welcome to the plcLib wiki!
 
 plcLib is a simple C/C++ code library, intended to allow PLC-style programming of Arduino-based systems and compatibles.
 
+Author: Walter Ditch
+
+Publisher: [www.electronics-micros.com](http://www.electronics-micros.com/).
+
 Useful links:
 * [Home](http://www.electronics-micros.com/software-hardware/plclib-arduino/)
 * [Contents](http://www.electronics-micros.com/software-hardware/plclib-arduino/#index)

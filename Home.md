@@ -12,3 +12,6 @@ Useful links:
 * [Installation](http://www.electronics-micros.com/software-hardware/plclib-arduino-install/) / [Revision History](http://www.electronics-micros.com/software-hardware/plclib-arduino-revision-history/)
 * [Command Reference](http://www.electronics-micros.com/software-hardware/plclib-arduino-command-reference/)
 * [Frequently Asked Questions](http://www.electronics-micros.com/software-hardware/plclib-arduino-frequently-asked-questions/)
+
+Related Projects:
+* [ArduinoLadder](https://github.com/cpipero/ArduinoLadder) A Graphical User Interface allowing entry of Arduino sketches in ladder diagram form, produced by Costantino Pipero.
